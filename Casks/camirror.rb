@@ -1,10 +1,10 @@
 cask "camirror" do
-  version "1.0"
-  sha256 "5351f47354c9a1ff327581e403f633b928d40402bf2e2c519176f24bdcc29c5c"
+  version "1.1"
+  sha256 "68662817a40766e1eeca0354c29170d3d96f6ebb699dae304ba70e43f6b97ed1"
 
   url "https://github.com/rmazann/CaMirror/releases/download/v#{version}/CaMirror-#{version}.zip"
   name "CaMirror"
-  desc "Menu bar virtual camera to freeze, loop, hide or mirror your video"
+  desc "Menu bar virtual camera to freeze, loop, hide, replace or mirror your video"
   homepage "https://github.com/rmazann/CaMirror"
 
   depends_on macos: ">= :sonoma"
