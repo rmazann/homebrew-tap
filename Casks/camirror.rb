@@ -7,7 +7,7 @@ cask "camirror" do
   desc "Menu bar virtual camera to freeze, loop, hide, replace or mirror your video"
   homepage "https://github.com/rmazann/CaMirror"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "CaMirror.app"
 
